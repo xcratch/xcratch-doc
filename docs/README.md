@@ -59,6 +59,14 @@ Xcratch can save your projects locally in the browser, without needing an accoun
 
 Projects are stored in your browser's IndexedDB, so they are tied to this browser and device, and clearing the browser's data deletes them. Back them up from time to time, and use a backup file with "Restore" to move projects to another browser or device. To open a single project in another editor such as Scratch, use "File > Save to your computer" to download it as an `.sb3` file.
 
+### Merge a project file into the current project
+
+Choose "File > Merge file" to merge another Scratch project file (`.sb`, `.sb2`, or `.sb3`) into the project you are currently editing, without replacing your existing work.
+
+- **What is merged**: sprites, stage backdrops, stage sounds, stage scripts and comments, global variables/lists/broadcast messages, monitors, and any extensions used by the imported project.
+- **Name and variable conflicts**: duplicate sprite, backdrop, and sound names are automatically renamed (with references inside the imported blocks updated to match). Global variables, lists, and broadcasts with the same name reuse the existing ones while keeping their current values. Conflicting local variables in imported sprites are renamed automatically.
+- **Stage scripts and comments**: imported stage scripts and standalone comments are shifted to the right so they do not overlap existing ones.
+
 ### Export blocks as images
 
 Right-click in the blocks area to export selected blocks or all blocks as SVG or PNG images. This makes it easy to capture and share screenshots of the blocks you've created.
